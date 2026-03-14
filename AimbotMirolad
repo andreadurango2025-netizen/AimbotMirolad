@@ -1,1 +1,520 @@
---[[ v1.0.0 https://wearedevs.net/obfuscator ]] return(function(...)local t={"\113\101\077\049\120\089\061\061","\086\076\077\118\122\043\061\061","\066\090\061\061","\067\090\122\113\065\068\088\053\084\088\102\078\083\076\061\061";"\119\104\056\103\078\055\071\109\103\104\089\061";"\069\054\110\076\090\086\052\113\111\120\043\061","\114\110\121\086";"\067\055\049\050\049\090\061\061","\116\077\071\071\087\071\084\071\116\055\116\056\082\089\061\061";"\110\048\055\106";"\101\048\069\115\043\086\119\100\110\106\065\112\054\118\056\112\074\110\120\069\043\086\066\088\043\050\069\079";"\076\103\087\112\070\076\114\097\048\089\111\106\089\090\061\061";"\048\120\066\083";"\055\080\110\049","\115\057\051\056\120\090\061\061";"\068\075\055\097\121\073\077\109\052\065\068\088\077\057\081\051","\099\052\077\087\099\070\043\112\068\089\061\061";"\055\067\081\098\054\099\085\115\122\086\116\061","\108\107\074\071\080\089\061\061";"\089\055\079\069\073\057\111\081\047\077\053\071\073\055\077\101\075\090\097\072\082\103\048\079\119\090\061\061","\082\069\075\109\069\105\104\071\105\056\106\086\105\106\071\085\097\105\110\065\078\109\079\061","\048\081\107\087\121\056\077\075\071\089\061\061";"\097\065\119\100\088\119\122\084\098\120\120\080","\120\079\070\070\054\049\074\111\047\047\056\121","\073\081\103\087","\086\073\122\118\112\083\098\047\073\078\068\061";"\117\109\112\052","\106\087\049\082\053\053\114\075\079\090\061\061","\081\048\101\075\073\077\067\115\099\115\067\061","\065\089\115\106\106\076\061\061";"\120\074\112\120\057\085\067\087\108\088\053\061";"\106\103\083\043";"\068\057\055\119\121\057\043\061";"\051\119\056\111\069\113\103\113\112\082\106\072\121\087\100\109\047\120\103\120","\099\048\076\065\055\066\077\118\049\072\054\106\110\068\085\078\108\076\061\061","\107\107\075\075\078\072\114\110\076\119\071\121\073\099\049\088\072\103\084\115\101\076\061\061";"\081\117\072\089\117\081\066\074\104\070\054\106\053\043\061\061";"\077\088\111\067\070\088\111\054\099\056\075\065\080\090\061\061","\067\115\106\088\101\114\097\113\068\088\116\084\053\106\089\108\056\054\076\056\122\071\120\115\070\048\072\098\085\076\061\061","\088\100\076\122\114\057\121\079\072\085\117\109\105\043\061\061","\103\078\050\078\082\101\066\087\078\067\090\061","\068\105\069\118\106\043\107\043\110\050\068\100\120\065\101\098\098\072\089\061","\102\055\099\085\114\081\090\066\084\107\082\047\112\071\116\102\099\048\105\056\120\085\113\043\065\080\073\053\077\076\061\061","\087\088\073\081\107\043\061\061";"\115\048\066\070";"\104\090\109\053\047\065\049\051\081\102\072\069";"\068\057\051\087\068\113\097\061","\117\069\112\054\066\050\118\072\090\069\079\061","\090\088\107\050\121\073\102\072","\106\105\100\097","\103\043\087\111\054\112\053\085\068\105\083\115\109\086\071\043\073\054\073\057\080\089\061\061","\054\082\067\117\047\089\103\121\047\066\109\100\056\076\061\061","\121\052\051\067\083\089\061\061";"\071\065\099\055\110\100\116\103\070\052\111\050\083\073\089\054\070\076\061\061";"\080\054\110\057";"\118\070\121\108\105\098\048\082\089\048\074\057\084\043\061\061","\052\120\055\049\080\052\119\049\071\120\114\067\055\073\114\079","\071\117\077\117\111\117\051\053\120\079\119\048\052\057\102\061";"\105\071\111\057\052\085\104\073\111\090\061\061";"\066\087\051\090\108\098\048\055\086\048\099\071\107\105\067\115";"\097\118\118\053\106\115\075\104\052\076\061\061";"\107\076\081\074\122\076\061\061","\104\104\080\087\101\108\057\056\070\076\061\061","\055\048\055\116\080\111\114\082\071\113\077\106\080\078\114\109\090\043\061\061";"\072\071\088\080\078\087\056\054\122\104\112\117\069\089\061\061";"\118\103\053\072\097\089\104\111\043\048\074\099";"\055\067\080\065\070\057\116\081\052\052\081\109\070\113\111\115\099\070\067\061","\068\065\116\067\120\088\075\098\052\111\089\081\083\113\111\100\083\043\061\061";"\077\121\057\105\068\089\061\061";"\121\078\107\109\121\057\119\056\121\120\080\057\077\088\078\043\080\089\061\061","\104\112\098\085\079\089\079\061","\108\090\075\057\117\087\110\103\057\056\043\081\068\089\099\112\089\068\103\080\075\076\061\061";"\054\118\103\121\117\043\061\061";"\122\119\108\048\107\090\061\061";"\117\043\116\061";"\102\099\098\083","\104\084\086\111\065\067\056\083","\080\073\055\081\116\076\061\061","\089\074\069\079\082\077\086\106\056\105\085\083\051\084\097\086\074\076\061\061","\083\090\100\104\071\090\061\061";"\105\067\066\085","\120\069\051\086\053\043\061\061";"\120\082\066\085\048\112\122\068\075\085\067\061";"\072\085\086\049","\069\114\055\054\080\082\087\110\114\069\047\111\121\090\061\061";"\081\070\056\111\104\099\071\088\071\088\050\061","\120\056\102\108";"\057\050\112\103\122\101\111\114\088\074\097\061";"\100\070\084\057\049\076\061\061","\081\110\075\073\102\121\101\072\116\097\108\061","";"\068\121\086\054";"\079\065\077\078\055\080\085\056\048\049\119\101\082\089\061\061";"\097\109\118\069\119\114\052\080\053\043\061\061","\086\048\106\068","\118\079\108\098\068\089\061\061";"\079\122\106\081","\116\043\111\080\101\079\098\061";"\112\119\087\049\108\111\048\081\104\114\066\074\100\089\055\116\111\051\108\061","\071\121\053\086","\068\056\051\122\080\057\107\115";"\077\114\117\055\056\043\078\061";"\113\105\108\073\102\043\061\061","\115\122\080\112\104\073\075\117\074\049\056\122","\121\122\087\072\048\085\115\101\043\072\053\061","\113\069\076\070\105\103\116\070\053\089\098\090\122\068\088\108\053\089\110\086\115\089\061\061";"\099\088\107\054\083\073\055\043\116\052\055\075";"\071\052\101\115\087\089\100\047\112\099\107\120\077\074\054\119\065\090\070\077\072\089\061\061";"\066\047\110\122\106\076\061\061","\114\119\049\075\085\073\120\112\047\112\068\054";"\077\076\103\055\100\073\051\106\107\043\061\061","\052\054\047\070\102\098\090\071\071\101\089\061";"\118\050\065\078\056\090\108\079\081\076\073\112\087\085\121\120";"\047\068\114\052\080\078\043\097\104\047\113\087","\118\112\107\082\067\090\061\061";"\070\056\051\112\116\088\051\072\099\051\106\119\068\056\051\115\068\043\061\061","\050\082\121\071","\071\081\076\074","\112\101\105\122","\083\116\048\111\119\115\079\081\114\105\090\061","\069\100\108\121\097\122\104\114\106\089\061\061","\047\113\085\084\043\102\101\048\051\050\047\047\089\104\080\055";"\080\088\051\115\080\090\061\061","\068\120\119\075\097\075\111\088\068\048\114\078\055\072\114\079","\112\104\109\115\047\114\098\112\076\085\043\101\097\053\087\088\043\116\053\061","\105\109\121\077\108\076\061\061","\070\078\099\055\097\078\051\051\077\079\055\048\097\111\111\081\097\076\061\061";"\048\068\086\082\090\081\119\113\119\098\107\103\110\106\057\074\068\076\061\061","\074\079\112\102\098\121\100\089\055\055\068\061";"\049\118\102\079";"\117\114\115\112\079\113\078\079\090\081\098\043\049\106\051\116\055\114\078\061","\109\082\097\087\071\099\117\072\107\049\101\090\122\049\052\086\055\067\057\076\105\077\074\087\100\082\043\061";"\050\111\051\106";"\055\106\089\090\113\053\099\070\055\053\068\061","\107\120\049\084\071\089\061\061","\120\047\054\119\050\069\089\098\088\047\075\119\065\101\049\081","\075\082\107\082\122\076\061\061","\111\114\122\106\079\089\061\061";"\121\099\066\052";"\080\067\112\116\097\088\051\090\110\113\075\078\120\070\050\043";"\099\052\112\043\116\052\055\069";"\110\048\055\097\121\088\051\079\080\052\090\061","\081\057\112\120\115\106\088\057","\103\075\103\053\090\076\061\061","\101\072\078\113\072\074\072\119\084\112\116\082\121\069\119\110\112\111\074\070\083\053\067\061","\089\051\105\051\071\078\065\100\048\097\087\114\106\122\068\047\057\088\054\107\048\054\119\122\077\114\051\089\087\076\061\061";"\111\070\077\087\121\120\102\061","\085\065\087\076","\112\105\077\071\084\115\087\073\090\057\053\117\113\043\061\061","\114\078\074\079\083\052\100\043\084\089\055\057\122\054\076\061","\048\054\069\077\105\076\061\061";"\049\075\119\070\122\076\061\061";"\054\068\055\050\103\074\074\057","\069\079\120\053","\052\076\051\090\104\089\061\061";"\104\077\104\109\115\065\098\112\106\101\056\118\072\089\061\061","\070\078\114\110\097\048\106\084\080\111\080\097\116\113\087\083\074\089\061\061","\078\067\081\118\118\110\122\048\115\051\122\077\087\105\108\073\110\113\048\106\054\076\061\061","\116\088\107\122\116\088\051\067";"\090\081\087\072\120\070\116\088\120\117\087\100\110\056\099\079\068\090\061\061","\071\057\119\088\071\111\119\051\110\079\077\090\120\072\099\079","\047\079\051\074\104\075\071\051\100\101\111\047\086\089\061\061";"\077\056\075\122\080\078\080\087\068\113\055\067\090\088\119\087\121\057\090\061","\068\057\103\056\070\088\107\116\110\073\051\080\080\056\115\087\110\043\061\061";"\069\075\107\089\107\080\086\105\083\106\090\083\072\090\061\061","\116\115\108\113";"\086\102\077\107\068\090\061\061";"\082\087\089\056\090\107\121\054\086\053\071\089";"\068\119\103\103\083\099\108\100\099\089\061\061";"\050\102\067\049\055\076\061\061";"\114\051\107\083","\089\066\110\071\090\089\061\061","\088\100\067\048\052\109\083\081\109\098\055\053\051\090\061\061";"\115\117\066\074\085\071\067\061","\085\080\065\120\066\089\061\061";"\109\066\108\055\077\089\061\061";"\070\081\106\120\121\065\080\113\068\075\077\073\110\052\055\072","\078\101\065\081\118\072\116\061";"\078\055\072\106";"\079\074\097\057","\090\054\102\117\115\069\109\071\120\043\061\061","\113\080\079\104\083\115\074\055\119\112\116\061";"\114\081\069\100\121\076\061\061";"\072\050\120\071\090\076\061\061";"\071\052\116\067\071\076\061\061";"\111\070\077\087\121\090\061\061","\080\109\116\083\106\080\090\106\088\069\043\061";"\090\043\065\110","\073\107\122\082\086\078\114\080\074\066\103\114\048\054\078\061","\071\106\117\087\114\089\061\061";"\082\115\104\115\078\075\050\083\074\089\061\061";"\115\069\083\052";"\071\067\112\073\098\049\071\043\090\090\048\089\053\090\061\061";"\043\103\085\102\117\089\061\061","\068\073\077\054\083\052\112\113","\121\057\111\122";"\069\119\074\086\106\086\056\069\107\119\111\107\072\074\116\061";"\065\070\113\050\071\089\061\061","\120\083\106\083";"\106\099\066\075\087\080\103\056\098\071\078\061","\090\088\107\122\121\056\111\065\099\089\061\061";"\088\053\103\057\102\076\061\061";"\105\109\112\098\071\090\061\061";"\070\056\051\112\116\088\051\072\099\089\061\061","\113\109\107\080\055\090\104\110\087\070\053\061","\047\087\120\085\114\051\072\081\053\090\061\061","\089\108\082\116\088\089\061\061";"\078\117\050\122\113\099\049\108\114\043\061\061","\118\097\099\120\074\068\067\120\069\106\086\103\121\097\107\106\099\113\084\108\057\043\061\061","\055\102\076\104\085\084\110\068\118\122\054\053\073\101\082\105\105\088\057\115\052\053\122\083\106\084\049\068\105\089\061\061";"\067\122\043\066\054\100\113\085","\099\100\043\085\073\080\119\070\051\080\049\073\120\070\119\118\097\048\098\114\050\043\061\061";"\117\054\075\090\103\090\061\061";"\090\069\083\080\113\118\099\099\049\083\090\111\071\089\061\061","\054\078\069\102\116\118\065\107\085\089\061\061","\080\048\114\054\121\073\102\061","\097\054\103\101\116\108\071\072\074\066\089\048\073\114\053\057\073\078\081\067\121\118\107\053\114\077\113\075\076\089\061\061","\099\088\077\107\049\057\065\070\071\110\108\061","\082\080\086\048\107\108\108\053\069\086\099\120\099\079\089\056\119\086\079\061";"\119\054\070\107\073\069\113\121\099\113\048\051\116\054\098\112\085\090\061\061";"\099\057\107\122\099\052\081\109\080\048\102\061";"\070\108\118\104","\078\055\086\120\078\106\090\108\048\086\069\114\083\105\089\061","\120\078\114\090\120\057\103\118\068\052\081\070\099\051\055\112\070\079\076\061";"\089\119\072\057\065\067\117\119\102\055\098\061";"\083\075\055\070\110\052\099\114\120\113\099\102\099\100\111\083";"\065\078\080\089\106\114\043\061";"\080\088\055\082\090\070\119\055\070\075\119\109\077\051\106\112","\099\057\122\054\052\055\101\122\109\073\071\052\106\076\108\061";"\057\085\076\108\056\090\061\061","\108\110\110\048";"\089\078\048\085\110\087\080\100\112\056\080\051\088\089\061\061";"\111\052\104\067\117\049\079\109\051\069\098\043\073\056\122\065\086\114\054\121\057\076\061\061","\075\110\048\047\109\082\098\082\116\088\106\109\073\113\104\052\083\097\067\043\076\107\109\111\048\056\105\120\066\089\061\061";"\066\120\079\087\100\080\074\057\077\078\087\082\122\078\090\061","\122\115\115\084\055\080\053\107\047\085\070\061","\109\090\116\120\111\057\077\074\052\079\070\061","\071\066\069\055";"\113\056\081\088\116\043\061\061";"\119\105\052\057\082\105\085\055\119\098\070\089\115\103\081\122\065\083\057\118\052\089\052\120\056\067\081\116\077\112\071\121\077\048\089\061","\070\090\114\068\106\076\103\090\109\043\061\061";"\088\089\056\068\081\106\089\076\098\086\117\120","\122\067\100\080","\103\101\047\073\074\106\106\047\104\071\067\061";"\099\078\087\056\077\065\077\087\121\073\087\080\077\051\078\081\052\056\053\061","\112\065\108\121\074\085\108\053\112\110\116\061","\115\057\112\099\051\098\105\088\081\071\086\069\078\047\121\072\088\057\048\118\110\100\106\086\070\109\073\075\073\076\061\061";"\083\081\055\110\068\120\111\053\110\073\106\051\110\073\119\080\116\076\061\061";"\076\068\109\117";"\067\066\122\110\088\079\048\078";"\074\078\055\122\080\048\051\055\116\113\099\084\111\081\111\054\120\100\102\061";"\086\077\066\048\115\057\081\120\106\085\099\109\114\104\101\099\084\119\055\067\069\089\061\061";"\088\119\108\116","\086\076\052\112","\066\050\076\090","\120\053\121\119";"\086\084\102\069\114\116\075\066\113\112\055\077\055\121\101\098\107\073\104\048\067\086\098\061","\068\117\116\048\057\109\120\066\113\113\101\085\109\102\053\061";"\055\082\089\057","\077\075\119\109\083\052\103\066\080\100\090\067\068\052\115\102","\107\112\050\114\074\090\061\061","\116\120\110\111\048\097\114\049\070\068\068\083\052\043\061\061";"\113\090\106\043\050\069\073\115\066\106\082\114\082\049\057\118\048\086\121\108\101\054\090\102\100\089\061\061";"\106\118\066\113\048\081\072\109\075\057\107\121\056\114\088\055\057\089\061\061","\047\110\109\054\099\119\083\087\052\100\122\053\118\043\061\061","\056\076\061\061";"\102\111\048\122\117\076\061\061";"\114\084\050\055\068\122\100\077\069\076\112\050","\117\080\099\048";"\108\051\120\068","\085\122\085\047\048\081\103\122\067\107\098\061";"\070\098\074\053\120\104\107\070\087\109\043\061";"\049\089\078\086\053\081\106\043\048\122\120\078\078\111\118\089\055\043\061\061";"\122\076\061\061";"\043\117\109\120\089\043\061\061","\086\076\053\066\047\052\070\061","\103\107\049\107","\088\074\079\061","\111\088\107\054\121\057\077\070\121\081\080\087\080\048\099\043\121\073\114\067\070\057\107\087\121\113\090\061";"\070\070\119\074\116\056\103\049\068\067\103\117\116\067\081\118","\118\101\075\106\079\043\061\061";"\084\088\048\056\102\110\109\078\051\090\061\061";"\097\079\087\101\087\117\068\103\047\085\097\061","\084\114\073\097\048\098\118\115\111\077\110\079\121\086\115\082\053\072\099\053\101\052\052\054\081\090\061\061";"\076\079\101\083\082\053\056\068\104\088\057\068\122\089\061\061";"\090\052\099\119\070\111\055\066\070\051\075\098\116\079\111\112\090\081\090\061","\089\102\075\074\120\116\050\118\081\076\061\061";"\048\081\107\115\080\048\077\119\099\057\051\109\121\057\070\061";"\104\073\106\098\087\052\088\052\109\119\119\098\120\076\061\061","\055\056\111\070\070\078\099\073\068\073\080\048\071\120\099\105\083\089\061\061";"\065\057\087\055\083\105\089\049\110\088\108\061";"\073\119\068\099\047\104\121\116\097\090\061\061","\050\119\105\067\084\053\108\103\075\090\061\061";"\066\055\121\116\072\102\115\089\120\090\074\082\109\089\061\061";"\119\114\073\103\090\067\072\100\110\074\078\080\109\078\089\061","\100\105\118\070\120\102\113\077\121\043\061\061","\100\107\080\077\087\101\090\072","\065\101\056\043\086\101\067\061","\077\057\111\072\099\117\114\049\071\090\061\061","\101\051\082\108\109\098\074\065\100\067\078\076\098\074\056\066\087\114\111\078\118\109\070\061","\056\077\112\116\088\048\116\106\104\084\080\111\090\121\088\102\081\050\109\043\051\090\057\053\109\122\086\098\090\090\061\061";"\097\075\082\122\052\107\119\077\070\078\066\087","\080\088\081\119\099\057\055\053";"\113\076\118\098\083\107\086\090\082\099\076\114","\112\104\053\103\057\084\073\083\055\097\072\101\099\043\061\061","\099\075\103\099","\090\117\081\115\075\108\113\086\108\120\053\120\055\043\089\053\112\116\068\061","\082\081\111\109";"\115\111\116\054","\098\080\073\104\050\121\104\048\077\043\081\049\070\073\115\101\057\057\071\069\107\048\053\061","\121\086\107\051\053\080\074\052\068\102\100\055\047\090\061\061";"\122\085\103\097";"\112\089\121\049","\076\047\049\077\070\072\086\112";"\053\057\073\073\098\102\065\049\089\101\081\052\115\052\079\107";"\103\108\053\117\056\089\061\061";"\110\052\112\072\099\057\051\122\116\088\070\061","\077\065\101\074\119\107\057\121\052\100\101\072";"\090\067\080\054\116\052\081\075";"\068\088\111\067\121\052\111\067\116\048\077\119\116\056\103\075","\043\117\097\090","\122\121\072\122\111\111\098\054\120\122\108\089\089\090\061\061";"\110\085\117\076\083\076\061\061";"\073\107\109\052";"\083\121\069\075\098\048\112\120\073\121\074\120\119\057\065\080\083\080\078\077\087\100\102\061","\110\054\054\084\113\102\089\071\081\047\119\071\089\071\056\065\072\076\061\061","\084\117\118\116";"\073\111\121\054\118\122\099\043\106\070\056\052\097\043\061\061";"\104\077\076\061","\090\116\086\056\106\097\051\115\105\052\104\114\057\043\061\061","\056\112\089\102\050\112\116\106\121\114\122\101\111\089\061\061";"\086\052\104\050\090\106\054\115\047\108\054\090";"\072\115\109\082\082\049\108\068\106\113\089\115\053\118\107\102\055\056\097\043\051\043\061\061";"\116\103\103\075\102\085\097\061";"\065\085\098\082\113\043\104\108\122\043\068\061","\111\051\080\069\116\081\089\067\110\100\075\067\097\088\043\072";"\097\073\077\055\090\088\075\067\083\078\051\088\099\088\081\088";"\121\053\043\086";"\099\068\076\072\073\114\076\066\105\104\050\120\049\067\113\098\088\069\122\122\109\043\061\061";"\099\065\055\048\075\043\061\061";"\105\099\079\052\101\069\114\086\066\072\103\117\111\057\099\090","\121\069\080\048\109\056\118\055\101\100\120\065\120\065\120\098","\055\120\051\090\120\056\075\105\090\052\081\075\121\117\080\066\068\081\116\061";"\099\120\114\056\116\070\112\069\099\079\114\079\077\078\111\098\111\090\061\061","\120\057\116\043\116\048\053\073\097\111\106\104\121\081\111\053\055\076\061\061","\083\057\070\054\052\078\099\050\110\057\112\082\080\088\099\055\052\089\061\061";"\113\068\068\089\082\057\102\114","\109\119\103\116\114\118\050\120\066\079\051\053\112\085\077\075\052\050\090\061";"\054\090\071\117\107\080\111\121\117\078\080\057\102\065\056\102\079\088\075\090\083\049\088\068\122\112\073\071\115\043\061\061","\117\113\071\122\078\043\061\061";"\057\099\085\118\043\090\061\061","\110\067\048\100\047\109\080\052\100\089\084\098\052\089\061\061";"\104\102\049\100\074\089\061\061";"\057\109\099\050\106\119\067\107\078\085\078\105\047\122\078\107\119\069\043\108";"\117\090\061\061";"\075\053\055\070\071\057\049\057\054\083\053\070";"\056\078\057\101\105\073\097\061";"\071\088\050\077\085\054\078\103\097\067\066\048\066\066\075\098\054\115\076\088\085\090\061\061";"\067\056\085\053\049\100\055\086\107\043\061\061";"\083\087\081\122\086\078\110\080\053\089\061\061";"\054\053\075\087\048\052\048\054\068\100\088\085\068\071\122\084\080\101\067\078\115\098\067\061","\056\122\101\112\054\090\061\061";"\079\098\117\122\047\043\061\061";"\104\067\073\097";"\111\056\111\065\099\057\107\054\097\076\061\061","\051\054\066\048\057\090\089\061","\068\056\119\110\077\052\103\052\120\065\089\098\070\088\112\087\111\073\070\061";"\110\079\106\110\089\073\070\098\072\079\065\089\047\054\078\061","\072\081\089\088";"\107\054\117\090\101\114\053\098\110\089\061\061","\119\089\085\110";"\065\120\106\119\121\086\114\101\051\076\061\061","\067\075\069\086\110\066\120\066";"\079\120\104\114\087\090\061\061";"\067\088\120\090\057\076\061\061","\073\088\049\119\073\043\061\061";"\089\120\100\066\087\055\0
+Repetir tarea.wait() hasta que el juego:IsLoaded()
+
+-- ================= SERVICIOS ==================
+local Players = game:GetService("Players")
+RunService local = juego:GetService("RunService")
+ServicioDeEntradaDeUsuario local = juego:ObtenerServicio("ServicioDeEntradaDeUsuario")
+local LocalPlayer = Jugadores.LocalPlayer
+Cámara local = espacio de trabajo.CurrentCamera
+
+-- ================= CONFIGURACIÓN =================
+FOV mínimo local, FOV máximo = 30, 180
+Campo de visión local = 80
+
+local MIN_DISTANCE, MAX_DISTANCE = 50, 1000
+local AIM_DISTANCE = 300
+
+local AimbotEnabled = false
+local ESPEnabled = false
+local ShowFOV = false
+local AimPartMode = "Head" -- Cabeza / Cuerpo
+local ExcludedPlayers = {} -- Tabla para almacenar jugadores excluidos
+local MaxExcludedPlayers = 4 -- Máximo de jugadores que se pueden excluir
+
+-- ================= GUI =================
+local ScreenGui = Instance.new("ScreenGui", LocalPlayer.PlayerGui)
+ScreenGui.Name = "Mirolad Aim 🎯"
+ScreenGui.IgnoreGuiInset = true
+ScreenGui.DisplayOrder = 9999
+ScreenGui.ResetOnSpawn = falso
+
+-- ================= LOGOTIPO =================
+local Logo = Instancia.new("TextButton", ScreenGui)
+Logo.Size = UDim2.new(0,72,0,72)
+Logo.Position = UDim2.new(0.06,0,0.08,0)
+Logo.AnchorPoint = Vector2.new(0.5,0.5)
+Logo.BackgroundTransparency = 0.3
+Logo.Text = ""
+Logo.Draggable = true
+Instance.new("UICorner", Logo).CornerRadius = UDim.new(1,0)
+
+local LogoLabel = Instance.new("TextLabel", Logo)
+LogoLabel.Tamaño = UDim2.new(1,0,1,0)
+LogoLabel.BackgroundTransparency = 1
+LogoLabel.Text = "Mirolad"
+LogoLabel.Font = Enum.Font.GothamBold
+LogoLabel.TextScaled = true
+LogoLabel.TextColor3 = Color3.nuevo(1,1,1)
+
+local LogoStroke = Instance.new("UIStroke", Logo)
+LogoStroke.Thickness = 3
+
+-- ================= HUB =================
+local Hub = Instancia.new("Marco", ScreenGui)
+Hub.Size = UDim2.new(0,340,0,360)
+Hub.Position = UDim2.new(0.14,0,0.12,0)
+Hub.BackgroundColor3 = Color3.fromRGB(18,18,22)
+Hub.BackgroundTransparency = 0.1
+Hub.Visible = false
+Instancia.new("UICorner", Hub)
+
+Encabezado local = Instancia.new("Etiqueta de texto", Hub)
+Header.Size = UDim2.new(1,0,0,34)
+Encabezado.TransparenciaDeFondo = 1
+Encabezado.Texto = "MiroladHub"
+Header.Font = Enum.Font.GothamBold
+Encabezado.TextoEscalado = verdadero
+Encabezado.TextColor3 = Color3.fromRGB(230,230,230)
+
+Logo.MouseButton1Click:Connect(function()
+	Hub.Visible = no Hub.Visible
+fin)
+
+-- ================= CENTRO DE VERIFICACIÓN DEL EQUIPO =================
+local TeamCheckHub = Instancia.new("Marco", ScreenGui)
+TeamCheckHub.Size = UDim2.new(0,340,0,420) -- Más alto para mostrar más jugadores
+TeamCheckHub.Position = UDim2.new(0.14 + 0.18,0,0.12,0) -- Al lado del hub principal
+TeamCheckHub.BackgroundColor3 = Color3.fromRGB(22,18,28)
+TeamCheckHub.BackgroundTransparency = 0.1
+TeamCheckHub.Visible = false
+Instancia.new("UICorner", TeamCheckHub)
+
+- Marco de desplazamiento para jugadores
+local PlayersScrollFrame = Instance.new("ScrollingFrame", TeamCheckHub)
+PlayersScrollFrame.Size = UDim2.new(1, -40, 1, -80)
+PlayersScrollFrame.Position = UDim2.new(0, 20, 0, 80)
+PlayersScrollFrame.BackgroundTransparency = 1
+PlayersScrollFrame.BorderSizePixel = 0
+PlayersScrollFrame.ScrollBarThickness = 6
+PlayersScrollFrame.ScrollBarImageColor3 = Color3.fromRGB(100, 60, 120)
+PlayersScrollFrame.CanvasSize = UDim2.new(0, 0, 0, 0) -- Se ajustará dinámicamente
+PlayersScrollFrame.AutomaticCanvasSize = Enum.AutomaticSize.Y
+
+local PlayersListLayout = Instance.new("UIListLayout", PlayersScrollFrame)
+PlayersListLayout.Padding = UDim.new(0, 5)
+Lista de jugadoresLayout.Orden de clasificación = Enumeración.Orden de clasificación.Orden de diseño
+
+local TeamCheckHeader = Instance.new("TextLabel", TeamCheckHub)
+TeamCheckHeader.Size = UDim2.new(1,0,0,34)
+TeamCheckHeader.BackgroundTransparency = 1
+TeamCheckHeader.Text = "Verificación de equipo"
+TeamCheckHeader.Font = Enum.Font.GothamBold
+Encabezado de verificación de equipo.Texto escalado = verdadero
+TeamCheckHeader.TextColor3 = Color3.fromRGB(230,180,230)
+
+-- ================= CÍRCULO DE CAMPO DE VISIÓN =================
+local FOVCircle = Instance.new("Frame", ScreenGui)
+FOVCircle.AnchorPoint = Vector2.new(0.5,0.5)
+FOVCircle.TransparenciaDeFondo = 1
+FOVCircle.Visible = false
+Instance.new("UICorner", FOVCircle).CornerRadius = UDim.new(1,0)
+
+local FOVStroke = Instance.new("UIStroke", FOVCircle)
+FOVStroke.Thickness = 2
+
+-- ================= SISTEMA ARCOÍRIS =================
+local RainbowColor = Color3.new(1,1,1)
+tarea.spawn(función()
+	local h = 0
+	mientras tarea.wait() hacer
+		h = (h + 0,003) % 1
+		RainbowColor = Color3.fromHSV(h,1,1)
+		FOVStroke.Color = RainbowColor
+		LogoStroke.Color = RainbowColor
+	fin
+fin)
+
+-- ================== VERIFICACIÓN DEL EQUIPO DE FUNCIONES ==================
+función local updateExcludedPlayersDisplay()
+	-- Limpiar lista anterior en el marco de desplazamiento
+	para _, niño en pares(PlayersScrollFrame:GetChildren()) hacer
+		Si child:IsA("Frame") entonces
+			hijo: Destruir()
+		fin
+	fin
+	
+	-- Limpiar etiquetas de estado anteriores
+	para _, niño en pares(TeamCheckHub:GetChildren()) hacer
+		Si child.Name == "StatusLabel" o child.Name == "ClearAllBtn" entonces
+			hijo: Destruir()
+		fin
+	fin
+	
+	-- Mostrar contador
+	local statusLabel = Instance.new("TextLabel", TeamCheckHub)
+	statusLabel.Name = "Etiqueta de estado"
+	statusLabel.Size = UDim2.new(1,0,0,30)
+	statusLabel.Position = UDim2.new(0,0,0,40)
+	statusLabel.BackgroundTransparency = 1
+	statusLabel.Text = "Jugadores excluidos: " .. #ExcludedPlayers .. "/" .. MaxExcludedPlayers
+	statusLabel.Font = Enum.Font.GothamBold
+	statusLabel.TextColor3 = Color3.fromRGB(220,180,220)
+	statusLabel.TextSize = 18
+	statusLabel.TextXAlignment = Enum.TextXAlignment.Center
+	
+	-- Primero mostrar jugadores excluidos
+	local excludedCount = 0
+	si #JugadoresExcluidos > 0 entonces
+		local excludedLabel = Instance.new("TextLabel", PlayersScrollFrame)
+		excludedLabel.Size = UDim2.new(1, 0, 0, 20)
+		excludedLabel.BackgroundTransparency = 1
+		excluidoLabel.Text = "=== EXCLUIDOS ==="
+		excludedLabel.Font = Enum.Font.GothamBold
+		excluidoLabel.TextColor3 = Color3.fromRGB(255, 100, 100)
+		excludedLabel.TextSize = 14
+		excludedLabel.LayoutOrder = 0
+		
+		para i, jugador en ipairs(ExcludedPlayers) hacer
+			entrada local = Instancia.new("Marco", PlayersScrollFrame)
+			entrada.Size = UDim2.new(1, 0, 0, 30)
+			entrada.BackgroundColor3 = Color3.fromRGB(60, 30, 50)
+			entrada.OrdenDeDiseño = i
+			Instancia.new("UICorner", entrada)
+			
+			local playerName = Instance.new("TextLabel", entry)
+			playerName.Size = UDim2.new(0.7, 0, 1, 0)
+			playerName.BackgroundTransparency = 1
+			playerName.Text = player.Name
+			playerName.Font = Enum.Font.Gotham
+			playerName.TextColor3 = Color3.new(1, 1, 1)
+			playerName.TextSize = 14
+			playerName.TextXAlignment = Enum.TextXAlignment.Left
+			playerName.Position = UDim2.new(0, 10, 0, 0)
+			
+			local removeBtn = Instance.new("TextButton", entry)
+			removeBtn.Size = UDim2.new(0, 70, 0, 24)
+			removeBtn.Position = UDim2.new(1, -75, 0, 3)
+			removeBtn.Text = "REMOVER"
+			removeBtn.Font = Enum.Font.GothamBold
+			removeBtn.TextSize = 12
+			removeBtn.BackgroundColor3 = Color3.fromRGB(200, 60, 60)
+			removeBtn.TextColor3 = Color3.new(1, 1, 1)
+			Instancia.new("UICorner", removeBtn)
+			
+			removeBtn.MouseButton1Click:Connect(function()
+				tabla.eliminar(JugadoresExcluidos, i)
+				actualizarDisplayDeJugadoresExcluidos()
+			fin)
+			
+			recuentoexcluido = recuentoexcluido + 1
+		fin
+	fin
+	
+	-- Mostrar todos los jugadores disponibles
+	local todosLosJugadores = Jugadores:ObtenerJugadores()
+	local availableLabel = Instance.new("TextLabel", PlayersScrollFrame)
+	availableLabel.Size = UDim2.new(1, 0, 0, 20)
+	availableLabel.BackgroundTransparency = 1
+	availableLabel.Text = "=== DISPONIBLES ==="
+	availableLabel.Font = Enum.Font.GothamBold
+	availableLabel.TextColor3 = Color3.fromRGB(100, 255, 100)
+	availableLabel.TextSize = 14
+	availableLabel.LayoutOrder = 100 + excludedCount
+	
+	local layoutOrderCounter = 100 + excludedCount + 1
+	
+	para _, jugador en ipairs(allPlayers) hacer
+		Si el jugador es diferente de LocalPlayer, entonces
+			local isExcluded = false
+			para _, excluido en ipairs(ExcludedPlayers) hacer
+				si excluido == jugador entonces
+					isExcluded = true
+					romper
+				fin
+			fin
+			
+			si no está excluido entonces
+				entrada local = Instancia.new("Marco", PlayersScrollFrame)
+				entrada.Size = UDim2.new(1, 0, 0, 30)
+				entrada.BackgroundColor3 = Color3.fromRGB(34, 44, 40)
+				entrada.OrdenDeDiseño = ContadorDeOrdenDeDiseño
+				Instancia.new("UICorner", entrada)
+				
+				local playerName = Instance.new("TextLabel", entry)
+				playerName.Size = UDim2.new(0.7, 0, 1, 0)
+				playerName.BackgroundTransparency = 1
+				playerName.Text = player.Name
+				playerName.Font = Enum.Font.Gotham
+				playerName.TextColor3 = Color3.new(1, 1, 1)
+				playerName.TextSize = 14
+				playerName.TextXAlignment = Enum.TextXAlignment.Left
+				playerName.Position = UDim2.new(0, 10, 0, 0)
+				
+				local addBtn = Instance.new("TextButton", entry)
+				addBtn.Size = UDim2.new(0, 70, 0, 24)
+				addBtn.Position = UDim2.new(1, -75, 0, 3)
+				addBtn.Text = #JugadoresExcluidos < JugadoresExcluidosMáximos y "EXCLUIR" o "LLENO"
+				addBtn.Font = Enum.Font.GothamBold
+				addBtn.TextSize = 12
+				addBtn.BackgroundColor3 = #ExcludedPlayers < MaxExcludedPlayers y Color3.fromRGB(60, 160, 60) o Color3.fromRGB(100, 100, 100)
+				addBtn.TextColor3 = Color3.nuevo(1, 1, 1)
+				addBtn.AutoButtonColor = #ExcludedPlayers < MaxExcludedPlayers
+				Instancia.new("UICorner", addBtn)
+				
+				si #JugadoresExcluidos < JugadoresExcluidosMáximos entonces
+					addBtn.MouseButton1Click:Connect(function()
+						tabla.insertar(JugadoresExcluidos, jugador)
+						actualizarDisplayDeJugadoresExcluidos()
+					fin)
+				fin
+				
+				layoutOrderCounter = layoutOrderCounter + 1
+			fin
+		fin
+	fin
+	
+	-- Botón para limpiar todos (fuera del scroll)
+	si #JugadoresExcluidos > 0 entonces
+		local clearBtn = Instance.new("TextButton", TeamCheckHub)
+		clearBtn.Name = "BorrarTodos"
+		clearBtn.Size = UDim2.new(0.8, 0, 0, 35)
+		clearBtn.Position = UDim2.new(0.1, 0, 1, -40)
+		clearBtn.Text = "LIMPIAR TODOS"
+		clearBtn.Font = Enum.Font.GothamBold
+		clearBtn.TextScaled = true
+		clearBtn.BackgroundColor3 = Color3.fromRGB(180, 60, 60)
+		clearBtn.TextColor3 = Color3.new(1, 1, 1)
+		Instancia.new("UICorner", clearBtn)
+		
+		clearBtn.MouseButton1Click:Connect(function()
+			Jugadores excluidos = {}
+			actualizarDisplayDeJugadoresExcluidos()
+		fin)
+	fin
+	
+	-- Asegurar que el lienzo se actualiza
+	PlayersScrollFrame.CanvasSize = UDim2.new(0, 0, 0, PlayersListLayout.AbsoluteContentSize.Y)
+fin
+
+-- ================== VERIFICACIÓN DEL EQUIPO BOTÓN ==================
+local TeamCheckBtn = Instance.new("TextButton", Hub)
+TeamCheckBtn.Size = UDim2.new(0,300,0,40)
+Posición del botón de verificación del equipo = UDim2.new(0,20,0,298)
+TeamCheckBtn.Text = "Comprobación de equipo - DESACTIVADA"
+TeamCheckBtn.Font = Enum.Font.GothamBold
+TeamCheckBtn.TextScaled = true
+TeamCheckBtn.BackgroundColor3 = Color3.fromRGB(80,40,100)
+TeamCheckBtn.TextColor3 = Color3.fromRGB(230,230,230)
+Instancia.new("UICorner", TeamCheckBtn)
+
+TeamCheckBtn.MouseButton1Click:Connect(function()
+	TeamCheckHub.Visible = no TeamCheckHub.Visible
+	TeamCheckBtn.Text = "Comprobación de equipo - "..(TeamCheckHub.Visible y "ON" o "OFF")
+	Si TeamCheckHub.Visible entonces
+		actualizarDisplayDeJugadoresExcluidos()
+	fin
+fin)
+
+-- ================== BOTÓN AIMBOT ==================
+local AimbotBtn = Instance.new("TextButton", Hub)
+AimbotBtn.Size = UDim2.new(0,300,0,40)
+AimbotBtn.Position = UDim2.new(0,20,0,44)
+AimbotBtn.Text = "Aimbot - DESACTIVADO"
+AimbotBtn.Font = Enum.Font.GothamBold
+AimbotBtn.TextScaled = true
+AimbotBtn.BackgroundColor3 = Color3.fromRGB(44,44,50)
+AimbotBtn.TextColor3 = Color3.fromRGB(230,230,230)
+Instancia.new("UICorner", AimbotBtn)
+
+AimbotBtn.MouseButton1Click:Connect(function()
+	AimbotEnabled = no AimbotEnabled
+	ShowFOV = Aimbot activado
+	FOVCircle.Visible = MostrarFOV
+	AimbotBtn.Text = "Aimbot - "..(AimbotEnabled y "ON" o "OFF")
+fin)
+
+-- ================= BOTÓN DE PARTE DE APUNTE =================
+local AimPartBtn = Instance.new("TextButton", Hub)
+AimPartBtn.Size = UDim2.new(0,300,0,36)
+AimPartBtn.Position = UDim2.new(0,20,0,94)
+AimPartBtn.Text = "Parte de puntería: CABEZA"
+AimPartBtn.Font = Enum.Font.GothamBold
+AimPartBtn.TextScaled = true
+AimPartBtn.BackgroundColor3 = Color3.fromRGB(70,120,200)
+AimPartBtn.TextColor3 = Color3.nuevo(1,1,1)
+Instancia.new("UICorner", AimPartBtn)
+
+AimPartBtn.MouseButton1Click:Connect(function()
+	AimPartMode = AimPartMode == "Cabeza" y "Cuerpo" o "Cabeza"
+	AimPartBtn.Text = "Parte de puntería: "..string.upper(AimPartMode)
+fin)
+
+-- ================= DESLIZADORES =================
+función local createSlider(yPos, texto, min, max, valor, color, callback)
+	etiqueta local = Instancia.new("Etiqueta de texto", Hub)
+	etiqueta.Posición = UDim2.new(0,20,0,yPos)
+	label.Size = UDim2.new(0,300,0,18)
+	etiqueta.TransparenciaDeFondo = 1
+	etiqueta.Texto = texto.": "..valor
+	etiqueta.TextColor3 = Color3.fromRGB(220,220,220)
+
+	marco local = Instancia.new("Marco", Hub)
+	frame.Position = UDim2.new(0,20,0,yPos+18)
+	frame.Size = UDim2.new(0,300,0,26)
+	frame.BackgroundColor3 = Color3.fromRGB(34,34,40)
+	Instancia.new("UICorner", frame)
+
+	local bar = Instancia.new("Marco", marco)
+	barra.BackgroundColor3 = color
+	bar.Size = UDim2.new((valor-mín)/(máximo-mín),0,1,0)
+	Instancia.new("UICorner", bar)
+
+	arrastre local = falso
+	frame.InputBegan:Connect(function(i)
+		Si i.UserInputType == Enum.UserInputType.MouseButton1, entonces arrastrar = verdadero.
+	fin)
+	frame.InputEnded:Connect(function(i)
+		Si i.UserInputType == Enum.UserInputType.MouseButton1, entonces arrastrar = falso.
+	fin)
+	UserInputService.InputChanged:Connect(function(i)
+		si arrastrando entonces
+			local rel = math.clamp((i.Position.X-frame.AbsolutePosition.X)/frame.AbsoluteSize.X,0,1)
+			bar.Size = UDim2.new(rel,0,1,0)
+			local v = math.floor(min+rel*(max-min))
+			etiqueta.Texto = texto.": "..v
+			devolución de llamada(v)
+		fin
+	fin)
+fin
+
+createSlider(138,"Tamaño FOV,"FOV_MÍNIMO,FOV_MÁXIMO,FOV,Color3.fromRGB(0,190,255),function(v) FOV=v end)
+createSlider(192,"Distancia de puntería",DISTANCIA_MIN,DISTANCIA_MAX,DISTANCIA_DE_PUNTERÍA,Color3.fromRGB(255,170,0),function(v) DISTANCIA_DE_PUNTERÍA=v end)
+
+-- ================= ESP (ARCO IRIS MEJORADO) ==================
+Aspectos destacados locales = {}
+
+función local addESP(p)
+	Si p == LocalPlayer o highlights[p], entonces regresar.
+	local hl = Instancia.new("Resaltar")
+	hl.FillTransparency = 0,85
+	hl.OutlineTransparency = 0
+	hl.DepthMode = Enum.HighlightDepthMode.AlwaysOnTop
+	hl.Parent = ScreenGui
+	resaltados[p] = hl
+	Si p.Character entonces hl.Adornee = p.Character fin
+	p.CharacterAdded:Connect(function(c) hl.Adornee=c end)
+fin
+
+función local removeESP(p)
+	Si highlights[p] entonces highlights[p]:Destroy() highlights[p]=nil fin
+fin
+
+tarea.spawn(función()
+	mientras tarea.wait() hacer
+		si ESPEnabled entonces
+			para _,hl en pares(resaltados) hacer
+				hl.FillColor = RainbowColor
+				hl.OutlineColor = RainbowColor
+			fin
+		fin
+	fin
+fin)
+
+local ESPBtn = Instance.new("TextButton", Hub)
+ESPBtn.Size = UDim2.new(0,300,0,40)
+ESPBtn.Position = UDim2.new(0,20,0,250)
+ESPBtn.Text = "ESP - APAGADO"
+ESPBtn.Font = Enum.Font.GothamBold
+ESPBtn.TextScaled = true
+ESPBtn.BackgroundColor3 = Color3.fromRGB(44,44,50)
+ESPBtn.TextColor3 = Color3.deRGB(230,230,230)
+Instancia.new("UICorner", ESPBtn)
+
+ESPBtn.MouseButton1Click:Connect(function()
+	ESPEnabled = no ESPEnabled
+	ESPBtn.Text = "ESP - "..(ESPEnabled y "ON" o "OFF")
+	si ESPEnabled entonces
+		para _,p en pairs(Players:GetPlayers()) hacer addESP(p) fin
+	demás
+		para p en pairs(highlights) hacer removeESP(p) fin
+	fin
+fin)
+
+Jugadores.PlayerAdded:Connect(función(p)
+	Si ESPEnabled, entonces agregar ESP(p)
+	-- Actualizar Team Check si está abierto
+	Si TeamCheckHub.Visible entonces
+		task.wait(0.3) -- Pequeña espera para que se cargue el jugador
+		actualizarDisplayDeJugadoresExcluidos()
+	fin
+fin)
+
+Jugadores.JugadorEliminar:Conectar(función(p)
+	removeESP(p)
+	-- Removedor de la lista de excluidos si está
+	para i, excluido en ipairs(ExcludedPlayers) hacer
+		si excluido == p entonces
+			tabla.eliminar(JugadoresExcluidos, i)
+			romper
+		fin
+	fin
+	-- Actualizar Team Check si está abierto
+	Si TeamCheckHub.Visible entonces
+		actualizarDisplayDeJugadoresExcluidos()
+	fin
+fin)
+
+-- ================== AIMBOT (MODIFICADO PARA EXCLUIR JUGADORES) =================
+función local getAimPart(char)
+	return AimPartMode=="Head" and char:FindFirstChild("Head")
+		o char:FindFirstChild("HumanoidRootPart") o char:FindFirstChild("Torso")
+fin
+
+función local visible(parte)
+	Si no es parte, entonces devuelve falso.
+	parámetros locales = RaycastParams.new()
+	params.FilterDescendantsInstances = {LocalPlayer.Character}
+	params.FilterType = Enum.RaycastFilterType.Blacklist
+	rayo local = workspace:Raycast(Camera.CFrame.Position, (part.Position-Camera.CFrame.Position), params)
+	Devuelve no ray o ray.Instance:IsDescendantOf(part.Parent)
+fin
+
+función local isPlayerExcluded(player)
+	para _, excluido en ipairs(ExcludedPlayers) hacer
+		si excluido == jugador entonces
+			devolver verdadero
+		fin
+	fin
+	devolver falso
+fin
+
+función local getTarget()
+	centro local = Vector2.new(Camera.ViewportSize.X/2,Camera.ViewportSize.Y/2)
+	mejor local,dist=nil,FOV
+	para _,p en pairs(Players:GetPlayers()) hacer
+		-- Verificar si el jugador está excluido
+		si isPlayerExcluded(p) entonces
+			continuar
+		fin
+		
+		Si p~=LocalPlayer y p.Character entonces
+			parte local = obtenerParteApuntar(p.Personaje)
+			Si parte y (parte.Position-Camera.CFrame.Position).Magnitude<=AIM_DISTANCE y visible(parte) entonces
+				local pos,on = Camera:WorldToViewportPoint(part.Position)
+				si entonces
+					local d=(Vector2.new(pos.X,pos.Y)-center).Magnitud
+					si d<dist entonces mejor=parte dist=d fin
+				fin
+			fin
+		fin
+	fin
+	devolver mejor
+fin
+
+RunService.RenderStepped:Conectar(función()
+	local vs=Camera.ViewportSize
+	FOVCircle.Position=UDim2.new(0,vs.X/2,0,vs.Y/2)
+	FOVCircle.Size=UDim2.new(0,FOV*2,0,FOV*2)
+	si AimbotEnabled entonces
+		parte local=obtenerObjetivo()
+		Si existe una parte, entonces Camera.CFrame = CFrame.lookAt(Camera.CFrame.Position, part.Position)
+	fin
+fin)
+
+-- Actualizar Team Check cuando un jugador cambia de nombre
+Jugadores.JugadorCambiado:Conectar(función(jugador)
+	Si TeamCheckHub.Visible entonces
+		tarea.espera(0.1)
+		actualizarDisplayDeJugadoresExcluidos()
+	fin
+fin)
